@@ -17,6 +17,8 @@ import urllib.request
 import pandas as pd
 import pyreadr
 
+import utils.transport
+import utils.session
 COMMIT = "6fd04ff513a5586b2338d02af759e06e3aa771d2"
 URL = (
     "https://raw.githubusercontent.com/thiyangt/denguedatahub/"
